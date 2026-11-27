@@ -16,11 +16,6 @@ window.AT_SITE = {
    "label": "Games",
    "url": "https://zbenja168.github.io/boom-dragndrop/",
    "current": true
-  },
-  {
-   "label": "Picture QBank",
-   "url": "https://zbenja168.github.io/boom-picqbank/",
-   "current": false
   }
  ],
  "home": "boom_index.html"
