@@ -108,6 +108,7 @@ BRICK = {
         },
         {
             "slug": "trace_mineral_disorders",
+            "images": {"Acrodermatitis enteropathica": "pic_img/msk-46-037.jpg"},
             "title": "Trace-Mineral Disorders",
             "subtitle": "Match each disorder to its molecular defect, mineral status, and classic features",
             "categories": ["Molecular Defect", "Mineral Status", "Classic Features"],

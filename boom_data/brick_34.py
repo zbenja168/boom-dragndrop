@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "odors_and_markers",
+            "images": {"Cystinuria": "pic_img/bopic-031.jpg"},
             "title": "Diagnostic Odors and Markers",
             "subtitle": "Match each disorder to its characteristic smell and the accumulating intermediate that causes it",
             "categories": ["Characteristic Odor", "Accumulating Intermediate"],
@@ -94,6 +95,7 @@ BRICK = {
         },
         {
             "slug": "transport_and_organic_acidemias",
+            "images": {"Cystinuria": "pic_img/bopic-031.jpg"},
             "title": "Transporter Defects and Organic Acidemias",
             "subtitle": "Match each disorder to its defective protein or enzyme and its distinguishing clinical marker",
             "categories": ["Defective Protein or Enzyme", "Distinguishing Marker"],

@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "hereditary_hyperbilirubinemias",
+            "images": {"Dubin-Johnson syndrome": "pic_img/bopic-064.jpg"},
             "title": "Hereditary Hyperbilirubinemias",
             "subtitle": "Match each inherited disorder to its defect, bilirubin type, and clinical hallmark",
             "categories": ["Molecular defect", "Bilirubin elevated", "Clinical hallmark"],

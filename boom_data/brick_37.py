@@ -98,6 +98,7 @@ BRICK = {
         },
         {
             "slug": "treatment_strategies",
+            "images": {"Methemoglobinemia": "pic_img/blpic-043.jpg"},
             "title": "Treatment Strategies",
             "subtitle": "Match each condition to its management strategy and the rationale behind it",
             "categories": ["Condition", "Management Strategy", "Rationale"],

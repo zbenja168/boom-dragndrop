@@ -98,6 +98,7 @@ BRICK = {
         },
         {
             "slug": "deficiency_toxicity_states",
+            "images": {"Rickets": "pic_img/bopic-060.jpg"},
             "title": "Deficiency and Toxicity States",
             "subtitle": "Match each clinical state to its vitamin, deficiency/excess, and hallmark finding",
             "categories": ["Vitamin Involved", "Deficiency or Excess", "Hallmark Finding"],

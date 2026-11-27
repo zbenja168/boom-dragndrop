@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "g6pd_hemolysis",
+            "images": {"Heinz bodies": "pic_img/bopic-019.jpg"},
             "title": "G6PD Deficiency and Hemolysis",
             "subtitle": "Match each finding or component to what it is and the mechanism behind it",
             "categories": ["Finding / Component", "What It Is", "Underlying Mechanism"],

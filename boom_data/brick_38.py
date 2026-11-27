@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "fredrickson_types",
+            "images": {"Familial hypercholesterolemia (type IIa)": "pic_img/bopic-070.jpg"},
             "title": "Fredrickson Primary Dyslipidemias",
             "subtitle": "Match each familial dyslipidemia to its lipoprotein defect, elevated lipoprotein(s), and key clinical feature",
             "categories": ["Lipoprotein defect", "Elevated lipoprotein(s)", "Key clinical feature"],
@@ -70,6 +71,7 @@ BRICK = {
         },
         {
             "slug": "physical_findings",
+            "images": {"Corneal arcus": "pic_img/repic-486.jpg", "Xanthelasma": "pic_img/repic-485.jpg"},
             "title": "Lipid Deposits and Physical Findings",
             "subtitle": "Match each observable finding to its description and its associated disorder",
             "categories": ["Description / location", "Associated disorder"],

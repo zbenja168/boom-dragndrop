@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "deletion_syndrome_profiles",
+            "images": {"Fanconi anemia": "pic_img/blpic-075.jpg"},
             "title": "Deletion Syndrome Clinical Profiles",
             "subtitle": "Match each condition to its genetic mechanism, chromosome region, and board buzzword",
             "categories": ["Genetic mechanism / cause", "Chromosome or region", "Board buzzword"],
